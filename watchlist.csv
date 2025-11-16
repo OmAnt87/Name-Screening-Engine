@@ -1,0 +1,32 @@
+Name,Country,Risk_Level,List_Type,Date_Added
+Vladimir Petrov,Russia,HIGH,OFAC SDN,2022-03-15
+Mohammed Al-Rashid,Syria,HIGH,UN Sanctions,2021-08-20
+Carlos Rodriguez-Garcia,Venezuela,MEDIUM,PEP,2023-01-10
+Kim Jong-Nam,North Korea,HIGH,OFAC SDN,2019-05-12
+Ibrahim Hassan,Yemen,MEDIUM,Terrorist Watch,2022-11-03
+Dmitry Volkov,Russia,HIGH,EU Sanctions,2022-04-01
+Ahmad Al-Masri,Lebanon,MEDIUM,Adverse Media,2023-02-14
+Juan Pablo Escobar,Colombia,HIGH,Drug Trafficking,2020-09-22
+Sergei Mikhailov,Russia,HIGH,OFAC SDN,2022-03-18
+Hassan Al-Turki,Saudi Arabia,LOW,PEP,2023-03-05
+Viktor Kozlov,Belarus,MEDIUM,EU Sanctions,2021-12-10
+Abdullah bin Salman,UAE,LOW,PEP,2022-07-19
+Nikolai Ivanov,Russia,HIGH,OFAC SDN,2022-03-20
+Chen Wei,China,MEDIUM,PEP,2023-01-25
+Ali Mohammed Hassan,Iraq,MEDIUM,Terrorist Watch,2022-06-15
+Roberto Martinez,Mexico,HIGH,Drug Trafficking,2021-10-08
+Yuri Petrov,Russia,HIGH,OFAC SDN,2022-03-22
+Omar Al-Baghdadi,Iraq,HIGH,Terrorist Watch,2020-11-30
+Andrei Sokolov,Russia,MEDIUM,EU Sanctions,2022-05-12
+Mohammed bin Rashid,UAE,LOW,PEP,2023-02-01
+Luis Fernando Gomez,Colombia,HIGH,Drug Trafficking,2021-07-14
+Pavel Volkov,Russia,HIGH,OFAC SDN,2022-03-25
+Khalid Al-Faisal,Saudi Arabia,LOW,PEP,2022-09-10
+Ivan Kuznetsov,Russia,MEDIUM,EU Sanctions,2022-04-15
+Zhang Wei,China,MEDIUM,PEP,2023-01-30
+Abdul Rahman,Afghanistan,HIGH,Terrorist Watch,2021-09-05
+Miguel Angel Ramirez,Mexico,HIGH,Drug Trafficking,2022-02-18
+Alexander Volkov,Russia,HIGH,OFAC SDN,2022-03-28
+Tariq Al-Hashimi,Iraq,MEDIUM,Adverse Media,2022-08-22
+Boris Petrov,Russia,HIGH,EU Sanctions,2022-04-20
+
